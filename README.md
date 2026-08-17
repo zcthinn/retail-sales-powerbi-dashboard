@@ -24,6 +24,13 @@ and Recommendations.
 - **QA & Debugging:** Cross-validated every figure against source data independently; 
   systematic isolation testing to trace discrepancies to their root cause
 
+## Limitations & Assumptions
+
+- The analysis uses historical Superstore transactional data.
+- Profit recovery estimates are directional and assume that identified discounting patterns can be influenced operationally.
+- Customer lifetime value and inventory constraints are not included.
+- Findings should therefore be validated against current business conditions before implementation.
+
 ## Pages
 1. Executive Summary
 2. Product Analysis
@@ -31,8 +38,6 @@ and Recommendations.
 4. Customer Segment Analysis
 5. Discount Analysis
 6. Recommendations
-
-## Screenshots
 
 ### Executive Summary
 ![Executive Summary](Summary.png)
