@@ -11,8 +11,7 @@ and Recommendations.
 - **Suggested action:** Require approval for discounts above 20% and audit the 80% discounts in Texas and Illinois.
 
 ## Key Findings
-- Estimated up to ~$67K in additional profit (about 23% uplift) from a discount cap
-  (~$45K) and pricing or cost fixes (~$22K)
+- Estimated up to about $67K in additional profit (about 23% uplift) from a discount cap (about $45K) and pricing or cost fixes (about $22K)
 - Found that discounts above 20% are loss-making overall, although Technology stays
   profitable in the 21-30% band
 - Isolated an 80% discount override in Texas/Illinois affecting only 2 sub-categories — 
@@ -74,3 +73,7 @@ Power BI Desktop, DAX, Power Query
 ## Download
 [Download the .pbix file](https://github.com/zcthinn/retail-sales-powerbi-dashboard/blob/main/Retail%20Sales%20Performance%20%26%20Profitability%20Analytics%20Project.pbix)
 to explore interactively.
+
+---
+
+© 2026 Zar Chi Thinn. Please do not present this work as your own.
